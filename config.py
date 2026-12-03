@@ -38,6 +38,7 @@ GAME_MAP = {
     "YonoVip": {"api": "yonovip", "ui": "YonoVip"},
     "789Jackpots": {"api": "789jackpots", "ui": "789Jackpots"},
     "INDRummy": {"api": "indrummy", "ui": "INDRummy"},
+    "SpinDost": {"api": "spindost", "ui": "SpinDost"},
     "YonoGames": {"api": "yonogames", "ui": "YonoGames"},
     "SpinCrush": {"api": "spincrush", "ui": "SpinCrush"},
     "YonoSlots": {"api": "yonoslots", "ui": "YonoSlots"},
