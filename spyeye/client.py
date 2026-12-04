@@ -13,7 +13,7 @@ class SpyEyeClient:
 
     async def verify_otp(self, session: aiohttp.ClientSession, app_name: str, request_id: str, otp: str) -> dict:
         url = f"{self.base_url}/yono?app={app_name}&action=verify&requestid={request_id}&otp={otp}&accesscode={self.access_code}"
-        async with session.get(url, ssl=False, timeout=40) as resp:
+        async with session.get(url, ssl=False, timeout=60) as resp:
             return await resp.json()
 
     async def cancel_request(self, session: aiohttp.ClientSession, app_name: str, request_id: str) -> dict:
